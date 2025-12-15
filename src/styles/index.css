@@ -9,33 +9,48 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
-body{
+body {
     background-color: rgb(56, 56, 56);
 }
-.trafficLightTop{
+
+.trafficLightTop {
     width: 30px;
     aspect-ratio: 1/7;
 }
-.trafficLightBody{
+
+.trafficLightBody {
     width: 200px;
     aspect-ratio: 1/3;
 }
-.trafficLightRed, .trafficLightYellow, .trafficLightGreen, .trafficLightPurple {
-    width: 120px;
-    height: 120px;
+
+.trafficLightRed,
+.trafficLightYellow,
+.trafficLightGreen {
+    width: 150px;
+    height: 150px;
 }
+
 .brightnessRed {
     box-shadow: 0 0 150px rgba(255, 0, 0, 0.75);
 }
+
 .brightnessYellow {
     box-shadow: 0 0 150px rgba(255, 255, 0, 0.75);
 }
+
 .brightnessGreen {
     box-shadow: 0 0 150px rgba(0, 128, 0, 0.75);
 }
+
 .bg-purple {
     background-color: purple;
 }
+
 .brightnessPurple {
     box-shadow: 0 0 150px rgba(128, 0, 128, 0.75);
+}
+
+.purpleAdded {
+    width: 120px;
+    height: 120px;
 }

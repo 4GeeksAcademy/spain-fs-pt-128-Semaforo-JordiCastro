@@ -46,16 +46,16 @@ const Home = () => {
 		<div className="container d-flex flex-column align-items-center">
 			<div className="trafficLightTop bg-dark"></div>
 			<div className="trafficLightBody bg-dark d-flex flex-column justify-content-around align-items-center rounded">
-				<div className={`trafficLightRed rounded-circle bg-danger ${color === "red" ? "brightnessRed" : ""}`} onClick={() => setColor("red")}></div>
-				<div className={`trafficLightYellow rounded-circle bg-warning ${color === "yellow" ? "brightnessYellow" : ""}`} onClick={() => setColor("yellow")}></div>
-				<div className={`trafficLightGreen rounded-circle bg-success ${color === "green" ? "brightnessGreen" : ""}`} onClick={() => setColor("green")}></div>
+				<div className={`trafficLightRed rounded-circle bg-danger ${color === "red" ? "brightnessRed" : ""} ${active ? "purpleAdded" : ""}`} onClick={() => setColor("red")}></div>
+				<div className={`trafficLightYellow rounded-circle bg-warning ${color === "yellow" ? "brightnessYellow" : ""} ${active ? "purpleAdded" : ""}`} onClick={() => setColor("yellow")}></div>
+				<div className={`trafficLightGreen rounded-circle bg-success ${color === "green" ? "brightnessGreen" : ""} ${active ? "purpleAdded" : ""}`} onClick={() => setColor("green")}></div>
 				{active && (
-					<div className={`trafficLightPurple rounded-circle bg-purple ${color === "purple" ? "brightnessPurple" : ""}`} onClick={() => setColor("purple")}></div>
+					<div className={`trafficLightPurple rounded-circle bg-purple ${color === "purple" ? "brightnessPurple" : ""} ${active ? "purpleAdded" : ""}`} onClick={() => setColor("purple")}></div>
 				)}
 			</div>
 			<div className="botonera mt-4">
 				<div className="btn btn-primary mx-2 p-2" onClick={() => changeColor(color)}>Change color</div>
-				<div className="btn btn-primary mx-2 p-2" onClick={() => setActive(true)}>Add purple</div>
+				<div className="btn btn-primary mx-2 p-2" onClick={() => setActive(!active)}>Add/remove purple</div>
 			</div>
 
 		</div>
