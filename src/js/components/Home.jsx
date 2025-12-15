@@ -7,20 +7,39 @@ import rigoImage from "../../img/rigo-baby.jpg";
 const Home = () => {
 
 	const [color, setColor] = useState("red")
+	const [active, setActive] = useState(false)
 
 	const changeColor = () => {
-		setColor((previusColor) => {
-			switch (previusColor) {
-				case "red":
-					return "yellow";
-				case "yellow":
-					return "green";
-				case "green":
-					return "red";
-				default:
-					return "red";
-			}
-		})
+		active ?
+			setColor((previusColor) => {
+				switch (previusColor) {
+					case "red":
+						return "yellow";
+					case "yellow":
+						return "green";
+					case "green":
+						return "purple";
+					case "purple":
+						return "red";
+					default:
+						return "red";
+				}
+			})
+
+			:
+
+			setColor((previusColor) => {
+				switch (previusColor) {
+					case "red":
+						return "yellow";
+					case "yellow":
+						return "green";
+					case "green":
+						return "red";
+					default:
+						return "red";
+				}
+			})
 	};
 
 	return (
@@ -30,9 +49,13 @@ const Home = () => {
 				<div className={`trafficLightRed rounded-circle bg-danger ${color === "red" ? "brightnessRed" : ""}`} onClick={() => setColor("red")}></div>
 				<div className={`trafficLightYellow rounded-circle bg-warning ${color === "yellow" ? "brightnessYellow" : ""}`} onClick={() => setColor("yellow")}></div>
 				<div className={`trafficLightGreen rounded-circle bg-success ${color === "green" ? "brightnessGreen" : ""}`} onClick={() => setColor("green")}></div>
+				{active && (
+					<div className={`trafficLightPurple rounded-circle bg-purple ${color === "purple" ? "brightnessPurple" : ""}`} onClick={() => setColor("purple")}></div>
+				)}
 			</div>
 			<div className="botonera mt-4">
 				<div className="btn btn-primary mx-2 p-2" onClick={() => changeColor(color)}>Change color</div>
+				<div className="btn btn-primary mx-2 p-2" onClick={() => setActive(true)}>Add purple</div>
 			</div>
 
 		</div>
