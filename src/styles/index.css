@@ -9,3 +9,27 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+body{
+    background-color: rgb(56, 56, 56);
+}
+.trafficLightTop{
+    width: 30px;
+    aspect-ratio: 1/7;
+}
+.trafficLightBody{
+    width: 200px;
+    aspect-ratio: 1/3;
+}
+.trafficLightRed, .trafficLightYellow, .trafficLightGreen {
+    width: 150px;
+    height: 150px;
+}
+.brightnessRed {
+    box-shadow: 0 0 150px rgba(255, 0, 0, 0.75);
+}
+.brightnessYellow {
+    box-shadow: 0 0 150px rgba(255, 255, 0, 0.75);
+}
+.brightnessGreen {
+    box-shadow: 0 0 150px rgba(0, 128, 0, 0.75);
+}
